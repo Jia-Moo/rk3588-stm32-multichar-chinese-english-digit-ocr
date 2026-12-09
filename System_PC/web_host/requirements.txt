@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+pyserial
+numpy
+opencv-python
+scipy
+torch
+torchvision
+ultralytics

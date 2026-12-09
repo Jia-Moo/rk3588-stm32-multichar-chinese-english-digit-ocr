@@ -1,0 +1,518 @@
+[
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/core_cm3.c",
+    "destination": "Libraries/CMSIS/core_cm3.c",
+    "sha256": "fe4f12a502736ceb3d6da0412cbbf8292fc9a5f380a09783d2f91989c884c566",
+    "prepared_sha256": "fe4f12a502736ceb3d6da0412cbbf8292fc9a5f380a09783d2f91989c884c566"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/core_cm3.h",
+    "destination": "Libraries/CMSIS/core_cm3.h",
+    "sha256": "4136ac10b288b55f1c13337faafeb323d1da4ddc93da09ee81bf29584941fafd",
+    "prepared_sha256": "4136ac10b288b55f1c13337faafeb323d1da4ddc93da09ee81bf29584941fafd"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_cl.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_cl.s",
+    "sha256": "4a0ee1a93a067fa4d339a6d735c5f8cb73ad6d6dac88b4d0cb9a22da0399ea08",
+    "prepared_sha256": "4a0ee1a93a067fa4d339a6d735c5f8cb73ad6d6dac88b4d0cb9a22da0399ea08"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/Libraries/CMSIS/startup/startup_stm32f10x_hd.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_hd.s",
+    "sha256": "1bb65ad52af53f622aae8203d6ee610c75f0eb4b60260f5931941a8ba64f7115",
+    "prepared_sha256": "1bb65ad52af53f622aae8203d6ee610c75f0eb4b60260f5931941a8ba64f7115"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_hd_vl.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_hd_vl.s",
+    "sha256": "7118c43f49140994318e42021d624c6d912ae5412a621fbc9144bb336acbffa6",
+    "prepared_sha256": "7118c43f49140994318e42021d624c6d912ae5412a621fbc9144bb336acbffa6"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_ld.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_ld.s",
+    "sha256": "e8a8295c43e7e49914d1800530aac8eca4d8405cbf3cf423087ac143192982d3",
+    "prepared_sha256": "e8a8295c43e7e49914d1800530aac8eca4d8405cbf3cf423087ac143192982d3"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_ld_vl.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_ld_vl.s",
+    "sha256": "b6e956f486d793155b4db11d5e8c6f87634dcab2ba6c241fae5fb1a1fdf6c598",
+    "prepared_sha256": "b6e956f486d793155b4db11d5e8c6f87634dcab2ba6c241fae5fb1a1fdf6c598"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_md.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_md.s",
+    "sha256": "bcf311ae1a3ebadb0b1e8b30d208a6fb80cb2e8fa98c7d3d214da3c006ba8e8a",
+    "prepared_sha256": "bcf311ae1a3ebadb0b1e8b30d208a6fb80cb2e8fa98c7d3d214da3c006ba8e8a"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_md_vl.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_md_vl.s",
+    "sha256": "4e21e1fde011aad8b2cef02d94f8d660fa2e6a2b337c1b02fb6f8669cdc7addb",
+    "prepared_sha256": "4e21e1fde011aad8b2cef02d94f8d660fa2e6a2b337c1b02fb6f8669cdc7addb"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/startup/startup_stm32f10x_xl.s",
+    "destination": "Libraries/CMSIS/startup/startup_stm32f10x_xl.s",
+    "sha256": "0b951d7f9dba678431a7446dc0625b072e3297450cbc7ce33ad8c3e81358e404",
+    "prepared_sha256": "0b951d7f9dba678431a7446dc0625b072e3297450cbc7ce33ad8c3e81358e404"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/stm32f10x.h",
+    "destination": "Libraries/CMSIS/stm32f10x.h",
+    "sha256": "f01962c29e9f493e662c4e33732b42719381dc5b61c8ebdd08221f4f480df851",
+    "prepared_sha256": "f01962c29e9f493e662c4e33732b42719381dc5b61c8ebdd08221f4f480df851"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/system_stm32f10x.c",
+    "destination": "Libraries/CMSIS/system_stm32f10x.c",
+    "sha256": "232408ba7322342af375d60822027d369148ec0e43f4d344634db0a6f383d7c8",
+    "prepared_sha256": "232408ba7322342af375d60822027d369148ec0e43f4d344634db0a6f383d7c8"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/CMSIS/system_stm32f10x.h",
+    "destination": "Libraries/CMSIS/system_stm32f10x.h",
+    "sha256": "bf3a85d4a7044b8ec73af05869a5ba06fbea659b1537f4eb76d5c7083c90fb41",
+    "prepared_sha256": "bf3a85d4a7044b8ec73af05869a5ba06fbea659b1537f4eb76d5c7083c90fb41"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/misc.h",
+    "destination": "Libraries/FWlib/inc/misc.h",
+    "sha256": "92b8e9ce063e57a3b6f35768c58f16df53ef31e2436fb23f477d495c9b4d59b6",
+    "prepared_sha256": "92b8e9ce063e57a3b6f35768c58f16df53ef31e2436fb23f477d495c9b4d59b6"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_adc.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_adc.h",
+    "sha256": "7a6981a638c81e1b38ea75157d7e980d5b06b8dd25b23d0ab4dd532a5a07e66b",
+    "prepared_sha256": "7a6981a638c81e1b38ea75157d7e980d5b06b8dd25b23d0ab4dd532a5a07e66b"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_bkp.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_bkp.h",
+    "sha256": "bf982e45796135f3ef5a1b5560d514f79649491c6e52dce4c8f743d1b60508ec",
+    "prepared_sha256": "bf982e45796135f3ef5a1b5560d514f79649491c6e52dce4c8f743d1b60508ec"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_can.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_can.h",
+    "sha256": "b01998c5430917682c4d27d5513d9ed8528e444310efeca53ee087c456ce9082",
+    "prepared_sha256": "b01998c5430917682c4d27d5513d9ed8528e444310efeca53ee087c456ce9082"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_cec.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_cec.h",
+    "sha256": "dce46df3d79a6a6006c1ee90ad0b83f8edf93da904a1c18863969cafedb8747a",
+    "prepared_sha256": "dce46df3d79a6a6006c1ee90ad0b83f8edf93da904a1c18863969cafedb8747a"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_crc.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_crc.h",
+    "sha256": "6dd4e3f6f3eed4b54da76ee5504b37e5503fbfed2f1509cf671d2c68332dbc43",
+    "prepared_sha256": "6dd4e3f6f3eed4b54da76ee5504b37e5503fbfed2f1509cf671d2c68332dbc43"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_dac.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_dac.h",
+    "sha256": "ae78205b38516a8ebaa25441033a42e1affbdc28e795e7c30e44cc80e867fe62",
+    "prepared_sha256": "ae78205b38516a8ebaa25441033a42e1affbdc28e795e7c30e44cc80e867fe62"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_dbgmcu.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_dbgmcu.h",
+    "sha256": "1641529f8f91f6be54a02f751004319c270edb81e8fffc34bc69345d4a79a83c",
+    "prepared_sha256": "1641529f8f91f6be54a02f751004319c270edb81e8fffc34bc69345d4a79a83c"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_dma.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_dma.h",
+    "sha256": "a956ef05e713e4da2276331f6a224bc67391052a679c83ed05de652b96e60314",
+    "prepared_sha256": "a956ef05e713e4da2276331f6a224bc67391052a679c83ed05de652b96e60314"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_exti.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_exti.h",
+    "sha256": "0877f2fd902a4a99446653d88b17668c78ed476c1229ab459137d728df6f8d62",
+    "prepared_sha256": "0877f2fd902a4a99446653d88b17668c78ed476c1229ab459137d728df6f8d62"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_flash.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_flash.h",
+    "sha256": "c55e942c837b1aa592485e80fbd9080482f1f125b68add3074aba2be782ed50e",
+    "prepared_sha256": "c55e942c837b1aa592485e80fbd9080482f1f125b68add3074aba2be782ed50e"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_fsmc.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_fsmc.h",
+    "sha256": "34ea6aae20d02d18e357fc5f26890f6bacefd85b70c0107af82ed83c67742e02",
+    "prepared_sha256": "34ea6aae20d02d18e357fc5f26890f6bacefd85b70c0107af82ed83c67742e02"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_gpio.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_gpio.h",
+    "sha256": "8aa88edb0ec620ae0f70ad44e7fca97cd399e0c24079a63601069ee4a2845b7d",
+    "prepared_sha256": "8aa88edb0ec620ae0f70ad44e7fca97cd399e0c24079a63601069ee4a2845b7d"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_i2c.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_i2c.h",
+    "sha256": "023a827b85a593be57662e2d750355a2ebc7185d699ae3f45ea033379c0afee3",
+    "prepared_sha256": "023a827b85a593be57662e2d750355a2ebc7185d699ae3f45ea033379c0afee3"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_iwdg.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_iwdg.h",
+    "sha256": "5754d0a80db3759bedd8e1f992206fda210e3f31781eb8ae2bfefed26557333e",
+    "prepared_sha256": "5754d0a80db3759bedd8e1f992206fda210e3f31781eb8ae2bfefed26557333e"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_pwr.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_pwr.h",
+    "sha256": "756847dd3323b668a67c3ebe18258898dff89d741acbf7cea4d581f5cdc35304",
+    "prepared_sha256": "756847dd3323b668a67c3ebe18258898dff89d741acbf7cea4d581f5cdc35304"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_rcc.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_rcc.h",
+    "sha256": "eb9a2dd627aade67e937994e03214fa483e8a7d8fb1dfad0ab578105ecdbb9d6",
+    "prepared_sha256": "eb9a2dd627aade67e937994e03214fa483e8a7d8fb1dfad0ab578105ecdbb9d6"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_rtc.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_rtc.h",
+    "sha256": "2ade7c0f0e31fc6bd4d2f6216575d6165f99d9aec7039fad15c053d7e2a14fed",
+    "prepared_sha256": "2ade7c0f0e31fc6bd4d2f6216575d6165f99d9aec7039fad15c053d7e2a14fed"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_sdio.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_sdio.h",
+    "sha256": "bad0a129a06ed6025f81247be5a7a6d63bf9c6a1661503a250994d17728d964b",
+    "prepared_sha256": "bad0a129a06ed6025f81247be5a7a6d63bf9c6a1661503a250994d17728d964b"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_spi.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_spi.h",
+    "sha256": "c883213466b5aa203fcb22599454e60742a8c6406d52fbf0a9497717be7e3ebd",
+    "prepared_sha256": "c883213466b5aa203fcb22599454e60742a8c6406d52fbf0a9497717be7e3ebd"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_tim.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_tim.h",
+    "sha256": "9128c2fd5c15c76e4165dcab17099c5ee85d495ed63584f5f8217bd99b1c6c56",
+    "prepared_sha256": "9128c2fd5c15c76e4165dcab17099c5ee85d495ed63584f5f8217bd99b1c6c56"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_usart.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_usart.h",
+    "sha256": "0c8ea6438ee37c44d263f7e861d4d45687d35bf7a99430b24bb4a0d9b0f52bb9",
+    "prepared_sha256": "0c8ea6438ee37c44d263f7e861d4d45687d35bf7a99430b24bb4a0d9b0f52bb9"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/inc/stm32f10x_wwdg.h",
+    "destination": "Libraries/FWlib/inc/stm32f10x_wwdg.h",
+    "sha256": "e70993561d77cf26f95ee1e1227bb13486d9835639939f4a3aa96dfa218a5179",
+    "prepared_sha256": "e70993561d77cf26f95ee1e1227bb13486d9835639939f4a3aa96dfa218a5179"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/misc.c",
+    "destination": "Libraries/FWlib/src/misc.c",
+    "sha256": "7c578133f5ab63c74d7e53ac2f66ff7ca13e25a7c5a99a3d565139e2a78e06a8",
+    "prepared_sha256": "7c578133f5ab63c74d7e53ac2f66ff7ca13e25a7c5a99a3d565139e2a78e06a8"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_adc.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_adc.c",
+    "sha256": "c5a18cc77d78b64e94b8e872a02ede1c23829eaa33b34aa6cd0b9ccae8a2f0a5",
+    "prepared_sha256": "c5a18cc77d78b64e94b8e872a02ede1c23829eaa33b34aa6cd0b9ccae8a2f0a5"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_bkp.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_bkp.c",
+    "sha256": "e36e255369e9e84d3e90c544c56c6ee37848dd25ba98da2025e862745cbbff7b",
+    "prepared_sha256": "e36e255369e9e84d3e90c544c56c6ee37848dd25ba98da2025e862745cbbff7b"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_can.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_can.c",
+    "sha256": "6bae6239993ff54e22bcfc987ec75b41ffc11af78e122fa33314a9277a6f6c92",
+    "prepared_sha256": "6bae6239993ff54e22bcfc987ec75b41ffc11af78e122fa33314a9277a6f6c92"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_cec.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_cec.c",
+    "sha256": "452a4d312533d600def5c610767c0587028fb60b85f9ca4bcb870f4c863bb5e7",
+    "prepared_sha256": "452a4d312533d600def5c610767c0587028fb60b85f9ca4bcb870f4c863bb5e7"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_crc.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_crc.c",
+    "sha256": "67d8f70692b9603345c3a34ad153d8cbce7cdb6601916f695134bdb70e899479",
+    "prepared_sha256": "67d8f70692b9603345c3a34ad153d8cbce7cdb6601916f695134bdb70e899479"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_dac.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_dac.c",
+    "sha256": "095e8075355148f733f971c956143becc5a3d48a92e78d252948596773a876bd",
+    "prepared_sha256": "095e8075355148f733f971c956143becc5a3d48a92e78d252948596773a876bd"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_dbgmcu.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_dbgmcu.c",
+    "sha256": "971934840eeac91c4d1903b147f236c83d2391c3eefd8ef29ff9cdbc619713ce",
+    "prepared_sha256": "971934840eeac91c4d1903b147f236c83d2391c3eefd8ef29ff9cdbc619713ce"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_dma.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_dma.c",
+    "sha256": "bc2f29107b047167713e2f041818c12283590a211ec51244bdb140fbb1527e06",
+    "prepared_sha256": "bc2f29107b047167713e2f041818c12283590a211ec51244bdb140fbb1527e06"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_exti.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_exti.c",
+    "sha256": "69b79c31b8911d060f2b5902e54ba4e44e0c8f6b1daddb54dac0c3d22993e962",
+    "prepared_sha256": "69b79c31b8911d060f2b5902e54ba4e44e0c8f6b1daddb54dac0c3d22993e962"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_flash.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_flash.c",
+    "sha256": "04596c288d21b237ba3a4a4c3a7aead14c6380e0a4951082620ada28faeb52cc",
+    "prepared_sha256": "04596c288d21b237ba3a4a4c3a7aead14c6380e0a4951082620ada28faeb52cc"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_fsmc.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_fsmc.c",
+    "sha256": "d04182cd90a3cccabea56c0c852384511b77e567fac9a1d98f33aa5de0e30ce5",
+    "prepared_sha256": "d04182cd90a3cccabea56c0c852384511b77e567fac9a1d98f33aa5de0e30ce5"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_gpio.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_gpio.c",
+    "sha256": "a213ab5d04370c0f90f4c3dd89bf03beacca88840d97631ef7c41a52daf50b22",
+    "prepared_sha256": "a213ab5d04370c0f90f4c3dd89bf03beacca88840d97631ef7c41a52daf50b22"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_i2c.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_i2c.c",
+    "sha256": "119dd4521a632005f7b302b1c80e95301ab6735d6414398b8e4ea2ce86df8d70",
+    "prepared_sha256": "119dd4521a632005f7b302b1c80e95301ab6735d6414398b8e4ea2ce86df8d70"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_iwdg.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_iwdg.c",
+    "sha256": "0622bdcf9950468803222546b103bb897687f133cdc747f8d24cd65ec271ff64",
+    "prepared_sha256": "0622bdcf9950468803222546b103bb897687f133cdc747f8d24cd65ec271ff64"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_pwr.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_pwr.c",
+    "sha256": "ba342c6c2f7311182af802dc6344351d842449bfa4c040f44fb2f744a120a5c1",
+    "prepared_sha256": "ba342c6c2f7311182af802dc6344351d842449bfa4c040f44fb2f744a120a5c1"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_rcc.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_rcc.c",
+    "sha256": "9abe325c0633c20a3d2c30f6751a8820fa37d97465b8588ad10f6855660389a5",
+    "prepared_sha256": "9abe325c0633c20a3d2c30f6751a8820fa37d97465b8588ad10f6855660389a5"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_rtc.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_rtc.c",
+    "sha256": "32ff23e917fe8ddab8ad526c26d0402e00aa546680b137b26f4468fab17903ec",
+    "prepared_sha256": "32ff23e917fe8ddab8ad526c26d0402e00aa546680b137b26f4468fab17903ec"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_sdio.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_sdio.c",
+    "sha256": "1b3f2d69fd4a203091bf25cb927bfba31f86fd56cfa5c0438bdd617e437dcbe2",
+    "prepared_sha256": "1b3f2d69fd4a203091bf25cb927bfba31f86fd56cfa5c0438bdd617e437dcbe2"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_spi.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_spi.c",
+    "sha256": "1a364ae775d9394e5df6a76aa095ac6d398c835402f8144912e9007bf3aa958d",
+    "prepared_sha256": "1a364ae775d9394e5df6a76aa095ac6d398c835402f8144912e9007bf3aa958d"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_tim.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_tim.c",
+    "sha256": "75d7a2e4e58d70ea0692b3f2b0e77d194961bd5b0b131317f4ead3e0a72f6e0e",
+    "prepared_sha256": "75d7a2e4e58d70ea0692b3f2b0e77d194961bd5b0b131317f4ead3e0a72f6e0e"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_usart.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_usart.c",
+    "sha256": "fb19efc599697911e459a44363e3ba373928650a8eaba46f7f48df6546a266fb",
+    "prepared_sha256": "fb19efc599697911e459a44363e3ba373928650a8eaba46f7f48df6546a266fb"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/Libraries/FWlib/src/stm32f10x_wwdg.c",
+    "destination": "Libraries/FWlib/src/stm32f10x_wwdg.c",
+    "sha256": "5a2200abb1fb74275c0698a6b10abb89b93ace82ad1b35072ac6b1ecf306045c",
+    "prepared_sha256": "5a2200abb1fb74275c0698a6b10abb89b93ace82ad1b35072ac6b1ecf306045c"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/diskio.c",
+    "destination": "User/fatfs/diskio.c",
+    "sha256": "3abc4d8191715435125e004369d853a5f7db1c4384fb1aa28f90649a51dee3f2",
+    "prepared_sha256": "0df1c1c72887ddef557f059d6c5d47cf0d24d925c2d79baf09a4668b9f03cbba"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/diskio.h",
+    "destination": "User/fatfs/diskio.h",
+    "sha256": "1d1674a8a8d280e16958af97a04a9c59a025e125207b9f3ba1c163b0b575661a",
+    "prepared_sha256": "1d1674a8a8d280e16958af97a04a9c59a025e125207b9f3ba1c163b0b575661a"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/ff.c",
+    "destination": "User/fatfs/ff.c",
+    "sha256": "ca31fb69c528d4cb6b7f966335a5c3d2163c2497ba39e6e904c513d2302e4ecd",
+    "prepared_sha256": "ca31fb69c528d4cb6b7f966335a5c3d2163c2497ba39e6e904c513d2302e4ecd"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/ff.h",
+    "destination": "User/fatfs/ff.h",
+    "sha256": "5e3231ce54d7a7a2b4b48d078b366869b599d86b2c1715ce319bd0812b19c67d",
+    "prepared_sha256": "5e3231ce54d7a7a2b4b48d078b366869b599d86b2c1715ce319bd0812b19c67d"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/ffconf.h",
+    "destination": "User/fatfs/ffconf.h",
+    "sha256": "7112d52535541614654fc5186da042225d004e7ceaf62894387515bad223bb8d",
+    "prepared_sha256": "9b3468025b856b736c7656488378fa787f3910845ba866cf6b35a2d4203231e2"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/FATFS/integer.h",
+    "destination": "User/fatfs/integer.h",
+    "sha256": "6207f2f3f194f6ed121ec910264669b606f2ca0ed19e91bac967c2c4e7297a8e",
+    "prepared_sha256": "6207f2f3f194f6ed121ec910264669b606f2ca0ed19e91bac967c2c4e7297a8e"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/flash/bsp_spi_flash.c",
+    "destination": "User/flash/bsp_spi_flash.c",
+    "sha256": "0d1ff8e74b3a1bbadfa50b55b465331089267b53b67961710c36b51faaa6ca33",
+    "prepared_sha256": "0d1ff8e74b3a1bbadfa50b55b465331089267b53b67961710c36b51faaa6ca33"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/flash/bsp_spi_flash.h",
+    "destination": "User/flash/bsp_spi_flash.h",
+    "sha256": "a84b840ac8a6271904fd1d37a2cd77eb95ccc66f0664358ef44eeafd006a0eff",
+    "prepared_sha256": "a84b840ac8a6271904fd1d37a2cd77eb95ccc66f0664358ef44eeafd006a0eff"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/font/fonts.c",
+    "destination": "User/font/fonts.c",
+    "sha256": "35c46d71c674318228006d27c6109406b34fd6f49aab99ace7052927363f8bba",
+    "prepared_sha256": "35c46d71c674318228006d27c6109406b34fd6f49aab99ace7052927363f8bba"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/font/fonts.h",
+    "destination": "User/font/fonts.h",
+    "sha256": "ae2446011c391f29d5c62cc678bdbc72581387e892d07134f7fbd9bb5a4985da",
+    "prepared_sha256": "ae2446011c391f29d5c62cc678bdbc72581387e892d07134f7fbd9bb5a4985da"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/lcd/bsp_ili9341_lcd.c",
+    "destination": "User/lcd/bsp_ili9341_lcd.c",
+    "sha256": "2d159443562cb38b2bfd482f6e586a4074171a67e84f11a08aafa671c91d0855",
+    "prepared_sha256": "2d159443562cb38b2bfd482f6e586a4074171a67e84f11a08aafa671c91d0855"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/lcd/bsp_ili9341_lcd.h",
+    "destination": "User/lcd/bsp_ili9341_lcd.h",
+    "sha256": "8dc58d0b048527a6985eed4df467bc22a197274625c784a37ab3571b0699840d",
+    "prepared_sha256": "8dc58d0b048527a6985eed4df467bc22a197274625c784a37ab3571b0699840d"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/lcd/bsp_xpt2046_lcd.c",
+    "destination": "User/lcd/bsp_xpt2046_lcd.c",
+    "sha256": "12a795c0063463851417e9b8642434fd46fc5f15e6cc37f117d53fc49d6b0ac7",
+    "prepared_sha256": "8ddb4bf5331820568ea62bf14102262316b6b7dcf281fc255fceaf11ad6da1d3"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/lcd/bsp_xpt2046_lcd.h",
+    "destination": "User/lcd/bsp_xpt2046_lcd.h",
+    "sha256": "a449059667bb2b4eab855b3bde69f8f586819bdb640c8ecc5ae4599626d29d73",
+    "prepared_sha256": "a449059667bb2b4eab855b3bde69f8f586819bdb640c8ecc5ae4599626d29d73"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/led/bsp_led.c",
+    "destination": "User/led/bsp_led.c",
+    "sha256": "33ac76f155bbe72a55afecdbdaa1a043130355ca31857b4a170438c39ef8747d",
+    "prepared_sha256": "33ac76f155bbe72a55afecdbdaa1a043130355ca31857b4a170438c39ef8747d"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/led/bsp_led.h",
+    "destination": "User/led/bsp_led.h",
+    "sha256": "54d466410c2470cc4233544dbdb8609e543cc7b4dee5aff734ba403fb7d71c02",
+    "prepared_sha256": "54d466410c2470cc4233544dbdb8609e543cc7b4dee5aff734ba403fb7d71c02"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/sdio/bsp_sdio_sdcard.c",
+    "destination": "User/sdio/bsp_sdio_sdcard.c",
+    "sha256": "d7e5c0822500e0cb6e85f0c81167497ab9fc0b2c462cb308f9bf551cb1f56e67",
+    "prepared_sha256": "d7e5c0822500e0cb6e85f0c81167497ab9fc0b2c462cb308f9bf551cb1f56e67"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/sdio/bsp_sdio_sdcard.h",
+    "destination": "User/sdio/bsp_sdio_sdcard.h",
+    "sha256": "f32f785f04c2bc1bef89994ffb8f15b2d4f2f069ad7d0531c25cdc50685067da",
+    "prepared_sha256": "f32f785f04c2bc1bef89994ffb8f15b2d4f2f069ad7d0531c25cdc50685067da"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/stm32f10x_conf.h",
+    "destination": "User/stm32f10x_conf.h",
+    "sha256": "50366cbbd431dc45cae92fe74a926359fd5e6146de5f8eba392205adbbea48a5",
+    "prepared_sha256": "50366cbbd431dc45cae92fe74a926359fd5e6146de5f8eba392205adbbea48a5"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/stm32f10x_it.c",
+    "destination": "User/stm32f10x_it.c",
+    "sha256": "d45640b76b1744711095236ead17ded42b6d7e82a35b5188a2e813474f423f20",
+    "prepared_sha256": "0477d972eba6b9bf2a2edfdabacfd26548d9b91ce5b8afdfd264f6ba87de7f7c"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/stm32f10x_it.h",
+    "destination": "User/stm32f10x_it.h",
+    "sha256": "311b20f4d5d5e8b7f5edb183fd5030951953461092c17dc5d42b2f24cc6b5388",
+    "prepared_sha256": "311b20f4d5d5e8b7f5edb183fd5030951953461092c17dc5d42b2f24cc6b5388"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/SysTick/bsp_SysTick.c",
+    "destination": "User/SysTick/bsp_SysTick.c",
+    "sha256": "bfc15202e7552f0c346ad2e8d34ecceb1e9f96be7cfea95e41593ea505a35fed",
+    "prepared_sha256": "bfc15202e7552f0c346ad2e8d34ecceb1e9f96be7cfea95e41593ea505a35fed"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/SysTick/bsp_SysTick.h",
+    "destination": "User/SysTick/bsp_SysTick.h",
+    "sha256": "327dc391b40454521dcaeca7356b756bcae464d4157ed933cae68bb1e66022fd",
+    "prepared_sha256": "327dc391b40454521dcaeca7356b756bcae464d4157ed933cae68bb1e66022fd"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/usart/bsp_usart.c",
+    "destination": "User/usart/bsp_usart.c",
+    "sha256": "2bd4d8667823da40ff408cb4b805a0c066bcad7eaf1109c9c984114e546cdd63",
+    "prepared_sha256": "2bd4d8667823da40ff408cb4b805a0c066bcad7eaf1109c9c984114e546cdd63"
+  },
+  {
+    "source": "37-SDIO—FatFs移植与读写测试/User/usart/bsp_usart.h",
+    "destination": "User/usart/bsp_usart.h",
+    "sha256": "9c1cbc53aa54255d255a2f1e96287665010775fa831c6f92b7c4f974a36074d6",
+    "prepared_sha256": "9c1cbc53aa54255d255a2f1e96287665010775fa831c6f92b7c4f974a36074d6"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/palette.c",
+    "destination": "User/palette.c",
+    "sha256": "cf1f4fca21dadbc3a6a24661b68059f6ed6dc0815acab5b0204f378ee859401b",
+    "prepared_sha256": "cf1f4fca21dadbc3a6a24661b68059f6ed6dc0815acab5b0204f378ee859401b"
+  },
+  {
+    "source": "29-电阻触摸屏—触摸画板/User/palette.h",
+    "destination": "User/palette.h",
+    "sha256": "202a68a36e27ad2036961b3cbcb1fb615b4721a1bda9f0d1a293d110ebe91ec3",
+    "prepared_sha256": "202a68a36e27ad2036961b3cbcb1fb615b4721a1bda9f0d1a293d110ebe91ec3"
+  }
+]

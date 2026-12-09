@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智能手写识别与聊天上位机</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-title">
+        <div class="eyebrow">INTELLIGENT HANDWRITING WORKSTATION</div>
+        <h1>智能手写识别与聊天上位机</h1>
+        <p>STM32 · Serial · Neural Network · TF Card</p>
+      </div>
+      <div class="topbar-metrics">
+        <div class="metric-card">
+          <span class="metric-label">连接状态</span>
+          <div class="metric-value">
+            <span id="headerConnectionLamp" class="signal-lamp offline"></span>
+            <span id="headerConnectionText">未连接</span>
+          </div>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">当前串口</span>
+          <div id="headerPort" class="metric-value mono">--</div>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">波特率</span>
+          <div id="headerBaud" class="metric-value mono">115200</div>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">当前时间</span>
+          <div id="headerClock" class="metric-value mono">--:--:--</div>
+        </div>
+      </div>
+    </header>
+
+    <section id="status-strip" class="status-strip">
+      <div class="status-chip primary">
+        <span class="chip-label">系统状态</span>
+        <span id="statusText" class="chip-value">就绪</span>
+      </div>
+      <div class="status-chip">
+        <span class="chip-label">收发统计</span>
+        <span id="statusCount" class="chip-value mono">RX: 0 / TX: 0 / 累计识别: 0</span>
+      </div>
+      <div class="status-chip">
+        <span class="chip-label">聊天状态</span>
+        <span id="chatStatus" class="chip-value mono">Chat: idle</span>
+      </div>
+      <div class="status-chip">
+        <span class="chip-label">最近命令</span>
+        <span id="statusCommand" class="chip-value mono">--</span>
+      </div>
+    </section>
+
+    <main class="dashboard-grid">
+      <div class="left-column">
+        <section id="serial-panel" class="panel glass-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">SERIAL</div>
+              <h2 class="panel-title">串口与模型设置</h2>
+            </div>
+            <span id="connectionLabel" class="status-badge offline">未连接</span>
+          </div>
+          <div class="panel-body stack-gap">
+            <div class="field-grid">
+              <label class="field">
+                <span>端口</span>
+                <select id="portSelect"></select>
+              </label>
+              <label class="field">
+                <span>波特率</span>
+                <select id="baudSelect">
+                  <option value="9600">9600</option>
+                  <option value="19200">19200</option>
+                  <option value="38400">38400</option>
+                  <option value="57600">57600</option>
+                  <option value="115200" selected>115200</option>
+                </select>
+              </label>
+              <label class="field field-span">
+                <span>汉字模型</span>
+                <select id="modelSelect"></select>
+              </label>
+            </div>
+            <div class="button-cluster">
+              <button id="connectBtn" class="action-btn action-primary">连接</button>
+              <button id="refreshBtn" class="action-btn action-secondary">刷新</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="control-panel" class="panel glass-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">CONTROL</div>
+              <h2 class="panel-title">识别控制台</h2>
+            </div>
+          </div>
+          <div class="panel-body stack-gap">
+            <div class="control-group">
+              <div class="group-caption">识别控制</div>
+              <div class="button-grid">
+                <button id="btnRecognize" class="action-btn action-primary">识别</button>
+                <button id="btnGetResult" class="action-btn action-secondary">获取结果</button>
+                <button id="btnClear" class="action-btn action-ghost">清除</button>
+                <button id="btnMulti" class="action-btn action-accent">多字识别</button>
+              </div>
+            </div>
+            <div class="control-group">
+              <div class="group-caption">手动命令</div>
+              <div class="manual-row">
+                <input id="manualCommand" type="text" class="mono" placeholder="例如: GET_RESULT">
+                <button id="sendManualBtn" class="action-btn action-secondary">发送</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="test-panel" class="panel glass-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">TEST</div>
+              <h2 class="panel-title">测试集评估</h2>
+            </div>
+          </div>
+          <div class="panel-body stack-gap">
+            <div class="button-grid">
+              <button id="btnTestMnist" class="action-btn action-secondary">MNIST 测试</button>
+              <button id="btnTestUser" class="action-btn action-secondary">用户样本测试</button>
+            </div>
+            <div id="testResult" class="result-ribbon">未开始</div>
+            <div id="testDetail" class="terminal-mini"></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="center-column">
+        <section id="image-panel" class="panel glass-panel hero-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">VISUAL</div>
+              <h2 class="panel-title">图像与轨迹主展示区</h2>
+            </div>
+          </div>
+          <div class="panel-body preview-grid">
+            <div class="preview-card spotlight">
+              <div class="preview-meta">
+                <span class="preview-label">28×28 输入预览</span>
+                <span class="preview-note mono">digit / emnist</span>
+              </div>
+              <img id="digitPreview" class="preview-img main-preview" alt="digit preview">
+            </div>
+            <div class="preview-card">
+              <div class="preview-meta">
+                <span class="preview-label">128×128 轨迹渲染</span>
+                <span class="preview-note mono">hanzi render</span>
+              </div>
+              <img id="hanziPreview" class="preview-img side-preview" alt="hanzi preview">
+            </div>
+          </div>
+        </section>
+
+        <div class="center-lower">
+          <section id="result-panel" class="panel glass-panel focus-panel">
+            <div class="panel-head">
+              <div>
+                <div class="panel-tag">RESULT</div>
+                <h2 class="panel-title">识别结果</h2>
+              </div>
+            </div>
+            <div class="panel-body result-stage">
+              <div id="resultBig" class="result-big">--</div>
+              <div id="resultInfo" class="result-info">置信度: --<br>模型: --<br>耗时: --</div>
+            </div>
+          </section>
+
+          <section id="topk-panel" class="panel glass-panel">
+            <div class="panel-head">
+              <div>
+                <div class="panel-tag">TOP-K</div>
+                <h2 class="panel-title">候选与置信度</h2>
+              </div>
+            </div>
+            <div class="panel-body stack-gap">
+              <div id="topkContent" class="topk-board"></div>
+              <div id="hanziCandidates" class="hanzi-candidates"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="right-column">
+        <section id="score-panel" class="panel glass-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">SCORE</div>
+              <h2 class="panel-title">Top-10 分数分布</h2>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div id="scoreChart" class="score-chart"></div>
+          </div>
+        </section>
+
+        <section id="history-panel" class="panel glass-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-tag">HISTORY</div>
+              <h2 class="panel-title">识别历史</h2>
+            </div>
+          </div>
+          <div class="panel-body history-shell">
+            <div class="history-table-wrap">
+              <table class="history-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>时间</th>
+                    <th>结果</th>
+                    <th>置信度</th>
+                    <th>模型</th>
+                    <th>耗时(us)</th>
+                    <th>Top-3</th>
+                  </tr>
+                </thead>
+                <tbody id="historyBody">
+                  <tr>
+                    <td colspan="7" class="empty-cell">暂无记录</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section id="debug-panel" class="panel glass-panel debug-panel">
+        <div class="panel-head">
+          <div>
+            <div class="panel-tag">TERMINAL</div>
+            <h2 class="panel-title">串口调试日志</h2>
+          </div>
+          <div class="debug-legend">
+            <span class="legend-item rx">RX</span>
+            <span class="legend-item tx">TX</span>
+            <span class="legend-item err">ERROR</span>
+            <span class="legend-item sys">SYSTEM</span>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div id="debugLog" class="debug-log"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="multi-hanzi-modal" class="modal-shell hidden">
+    <div class="modal-box glass-panel">
+      <div class="modal-header">
+        <div>
+          <div class="panel-tag">MULTI HANZI</div>
+          <h2 class="panel-title">多字汉字识别结果</h2>
+        </div>
+        <button id="closeMultiBtn" class="action-btn action-ghost">关闭</button>
+      </div>
+      <div class="multi-modal-grid">
+        <div class="preview-card">
+          <div class="preview-meta">
+            <span class="preview-label">完整轨迹图</span>
+            <span class="preview-note mono">full render</span>
+          </div>
+          <img id="multiFullPreview" class="preview-img modal-preview" alt="multi full preview">
+        </div>
+        <div class="preview-card">
+          <div class="preview-meta">
+            <span class="preview-label">YOLO 检测图</span>
+            <span class="preview-note mono">detection overlay</span>
+          </div>
+          <img id="multiYoloPreview" class="preview-img modal-preview" alt="multi yolo preview">
+        </div>
+      </div>
+      <div class="preview-card">
+        <div class="preview-meta">
+          <span class="preview-label">逐字对齐图</span>
+          <span class="preview-note mono">character alignment</span>
+        </div>
+        <div id="multiChars" class="multi-char-strip"></div>
+      </div>
+      <div id="multiResultText" class="result-ribbon">尚未产生多字识别结果</div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

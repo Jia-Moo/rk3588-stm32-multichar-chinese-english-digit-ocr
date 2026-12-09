@@ -1,0 +1,29 @@
+[Unit]
+Description=Handwriting Lab
+After=network.target
+
+[Service]
+Type=simple
+User=handwriting-lab
+WorkingDirectory=/opt/handwriting-lab
+Environment=HANDWRITING_PORT=8000
+Environment=HANDWRITING_RKNN=1
+Environment=HANDWRITING_SWIN_ONNX=1
+Environment=HANDWRITING_SWIN_NPU=1
+Environment=HANDWRITING_TRAJ_ONNX=1
+Environment=HANDWRITING_COMPARE_ONNX=1
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=OMP_NUM_THREADS=4
+Environment=PYTHONUNBUFFERED=1
+Environment=YOLO_CONFIG_DIR=/opt/handwriting-lab/runtime/.ultralytics
+Environment=YOLO_AUTOINSTALL=false
+Environment=YOLO_OFFLINE=true
+ExecStartPre=-+/usr/local/libexec/handwriting-lab-memory apply
+ExecStart=/opt/handwriting-lab/.venv/bin/python -m uvicorn backend:app --host 0.0.0.0 --port 8000 --workers 1
+ExecStopPost=-+/usr/local/libexec/handwriting-lab-memory restore
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

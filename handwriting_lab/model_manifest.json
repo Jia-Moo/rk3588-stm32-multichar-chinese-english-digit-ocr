@@ -1,0 +1,250 @@
+{
+  "app": "handwriting_lab",
+  "models": [
+    {
+      "id": "knn",
+      "name": "课程3近邻",
+      "modes": [
+        "digit"
+      ],
+      "assets": [
+        "data/digits.npz"
+      ],
+      "input_shape": [
+        8,
+        8
+      ],
+      "input_description": "0..16灰度，按行展开后除以16",
+      "num_classes": 10,
+      "label_map": "0-9"
+    },
+    {
+      "id": "perceptron",
+      "name": "感知机",
+      "modes": [
+        "digit"
+      ],
+      "assets": [
+        "models/perceptron_weights.npz"
+      ],
+      "input_shape": [
+        28,
+        28
+      ],
+      "input_description": "黑底白字，0..1，784维",
+      "num_classes": 10,
+      "label_map": "0-9"
+    },
+    {
+      "id": "fnn",
+      "name": "FNN",
+      "modes": [
+        "digit"
+      ],
+      "assets": [
+        "models/fnn_weights.npz"
+      ],
+      "input_shape": [
+        28,
+        28
+      ],
+      "input_description": "黑底白字，0..1，784维",
+      "num_classes": 10,
+      "label_map": "0-9"
+    },
+    {
+      "id": "emnist",
+      "name": "EMNIST CharNet",
+      "modes": [
+        "character"
+      ],
+      "assets": [
+        "models/emnist_weights.npz"
+      ],
+      "input_shape": [
+        28,
+        28
+      ],
+      "input_description": "黑底白字，0..1，784维",
+      "num_classes": 62,
+      "label_map": "0-9,A-Z,a-z"
+    },
+    {
+      "id": "resnet18",
+      "name": "ResNet18",
+      "modes": [
+        "hanzi"
+      ],
+      "assets": [
+        "models/hanzi_resnet18.pth"
+      ],
+      "input_shape": [
+        128,
+        128
+      ],
+      "input_description": "黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "vit",
+      "name": "ViT",
+      "modes": [
+        "hanzi"
+      ],
+      "assets": [
+        "models/hanzi_vit.pth"
+      ],
+      "input_shape": [
+        128,
+        128
+      ],
+      "input_description": "黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "swin",
+      "name": "Swin",
+      "modes": [
+        "hanzi"
+      ],
+      "assets": [
+        "models/hanzi_swin.pth"
+      ],
+      "input_shape": [
+        128,
+        128
+      ],
+      "input_description": "黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "strokeformer",
+      "name": "StrokeFormer",
+      "modes": [
+        "hanzi"
+      ],
+      "assets": [
+        "models/strokeformer.pth"
+      ],
+      "input_shape": [
+        128,
+        128
+      ],
+      "input_description": "图像及真实8维笔画序列，最多768点",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "traj_only",
+      "name": "TrajOnly",
+      "modes": [
+        "hanzi"
+      ],
+      "assets": [
+        "models/traj_only.pth"
+      ],
+      "input_shape": null,
+      "input_description": "真实8维笔画序列，最多768点",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "yolo_resnet18",
+      "name": "YOLO + ResNet18",
+      "modes": [
+        "multi"
+      ],
+      "assets": [
+        "models/yolo_hanzi.pt",
+        "models/hanzi_resnet18.pth"
+      ],
+      "input_shape": [
+        256,
+        640
+      ],
+      "input_description": "YOLO 检测后逐字裁剪；识别输入：黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "yolo_vit",
+      "name": "YOLO + ViT",
+      "modes": [
+        "multi"
+      ],
+      "assets": [
+        "models/yolo_hanzi.pt",
+        "models/hanzi_vit.pth"
+      ],
+      "input_shape": [
+        256,
+        640
+      ],
+      "input_description": "YOLO 检测后逐字裁剪；识别输入：黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "yolo_swin",
+      "name": "YOLO + Swin",
+      "modes": [
+        "multi"
+      ],
+      "assets": [
+        "models/yolo_hanzi.pt",
+        "models/hanzi_swin.pth"
+      ],
+      "input_shape": [
+        256,
+        640
+      ],
+      "input_description": "YOLO 检测后逐字裁剪；识别输入：黑底白字，0..255",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "yolo_strokeformer",
+      "name": "YOLO + StrokeFormer",
+      "modes": [
+        "multi"
+      ],
+      "assets": [
+        "models/yolo_hanzi.pt",
+        "models/strokeformer.pth"
+      ],
+      "input_shape": [
+        256,
+        640
+      ],
+      "input_description": "YOLO 检测后逐字裁剪；识别输入：图像及真实8维笔画序列，最多768点",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    },
+    {
+      "id": "yolo_traj_only",
+      "name": "YOLO + TrajOnly",
+      "modes": [
+        "multi"
+      ],
+      "assets": [
+        "models/yolo_hanzi.pt",
+        "models/traj_only.pth"
+      ],
+      "input_shape": [
+        256,
+        640
+      ],
+      "input_description": "YOLO 检测后逐字裁剪；识别输入：真实8维笔画序列，最多768点",
+      "num_classes": 7356,
+      "label_map": "models/label_map.json"
+    }
+  ],
+  "notes": [
+    "仅保留正式推理模型，不复制训练快照和聊天配置。",
+    "原始来源路径仅用于审计，运行时不读取F盘。"
+  ],
+  "asset_integrity": "source_manifest.json"
+}

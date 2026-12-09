@@ -1,0 +1,141 @@
+{
+  "common": [
+    {
+      "destination": "data/digits.npz",
+      "size": 49657,
+      "sha256": "fd0b7fc9d5cd3ee4300d48497aa0848116359f921915997d2ef2d443a90a11a7"
+    },
+    {
+      "destination": "models/label_map.json",
+      "size": 145670,
+      "sha256": "e146f8b6c2bdeeb3d6a965419e5cfc3905e649f1725bada9a69ad36b19c1ebf7"
+    },
+    {
+      "destination": "models/emnist_weights.npz",
+      "size": 218046,
+      "sha256": "4da378cf16cadff6883e43b177a3e6298811237cc015c24000c5637c8878ff0b"
+    },
+    {
+      "destination": "models/fnn_weights.npz",
+      "size": 408086,
+      "sha256": "f886ed9c2f98a3a86908f97155b6f5ca617bfc7ef14de53f01a53c30f815b934"
+    },
+    {
+      "destination": "models/hanzi_resnet18.pth",
+      "size": 119842497,
+      "sha256": "6e84dd55178f96511c57ec1992f25d65d639b1536c16f81db63f53ba82cdf9cd"
+    },
+    {
+      "destination": "models/hanzi_swin.pth",
+      "size": 133392714,
+      "sha256": "0547e8ccf7e64b74d8c68a51e2c51a23970f160781c643dbb0bec9b434a32f88"
+    },
+    {
+      "destination": "models/hanzi_vit.pth",
+      "size": 364114571,
+      "sha256": "ed96a8889404a97a4962f43a968352c6565e8b9cd7bb08029c5fd24b9f672ecc"
+    },
+    {
+      "destination": "models/perceptron_weights.npz",
+      "size": 63250,
+      "sha256": "4f34d36b96da37c03693c7464b2cc0473093dc608a8147e838cc7b39b26a6baf"
+    },
+    {
+      "destination": "models/strokeformer.pth",
+      "size": 141428768,
+      "sha256": "0f9138df111efa3c210221d384c68cc495d6e7cdbf0ecda3305c64768e7e3a48"
+    },
+    {
+      "destination": "models/traj_bridge_cut_v1.pt",
+      "size": 114211,
+      "sha256": "5a813036e777c35f28e0063f7cd73c14836fe5feea61f39b80710de9a12d1a93"
+    },
+    {
+      "destination": "models/traj_only.pth",
+      "size": 29288886,
+      "sha256": "5bd6b499f1eb1da755f40e0201e0a09c9f1e4cbcdc569edc40641d7bf5db044a"
+    },
+    {
+      "destination": "models/traj_only_density_v1.pth",
+      "size": 29288184,
+      "sha256": "a596a9eecbd4ad19aaf8668b30791627213e2241aab103f319ecf513ffae49f4"
+    },
+    {
+      "destination": "models/traj_only_density_v2.pth",
+      "size": 29288184,
+      "sha256": "f9452f43be981b07d239a61fd0d2926ddb99cb5e7de4d684519f10cf1b809f29"
+    },
+    {
+      "destination": "models/yolo_hanzi.pt",
+      "size": 12292600,
+      "sha256": "c8ba7f8ee8d461134518e5c25aa8439b06702f64379b252591e66fb1a1f93620"
+    },
+    {
+      "destination": "models/yolo_hanzi_dense.pt",
+      "size": 10455469,
+      "sha256": "476b2dc469e711b0f57fc9f5f750212af285c1e41fe040f38c91ae9eb194644b"
+    }
+  ],
+  "rk3588": [
+    {
+      "destination": "models/rk3588/resnet18.rknn",
+      "size": 30184177,
+      "sha256": "d38f1f554b5087ec03630a7751b03c113178ef7713d607aec0c94e0fa108c594"
+    },
+    {
+      "destination": "models/rk3588/stroke_fusion_fp32.onnx",
+      "size": 30665403,
+      "sha256": "e1a496c3b7041719475de2cdf001070a1d54b1d20015ee55ce0a34e94a125e70"
+    },
+    {
+      "destination": "models/rk3588/stroke_shared.json",
+      "size": 187,
+      "sha256": "30002f8af098b2e87c5daa7258d559f5e2c69e5f70f377ba156bfaa56abd1596"
+    },
+    {
+      "destination": "models/rk3588/swin_backbone.rknn",
+      "size": 39287792,
+      "sha256": "344630fc692e4a4dc98a34345a30b766d0cbb7b095e47103c71fe046859c2c2a"
+    },
+    {
+      "destination": "models/rk3588/swin_fp32.onnx",
+      "size": 135691922,
+      "sha256": "685082234f5c21889d49fc2f0da8d245ec2d1a4092c8911ffd0d0de45369ed35"
+    },
+    {
+      "destination": "models/rk3588/swin_tail_fp32.onnx",
+      "size": 79424871,
+      "sha256": "6f966ad10d079aaf340d6fd8fff673294d0db3dd10f403cf9390236f0c6065ef"
+    },
+    {
+      "destination": "models/rk3588/traj_only_fp32.json",
+      "size": 89,
+      "sha256": "8ca4c15dfb651d433157965adfe0a4ccae2f27a8e827d865c301cf14cf6665c1"
+    },
+    {
+      "destination": "models/rk3588/traj_only_fp32.onnx",
+      "size": 29084065,
+      "sha256": "ebe86c4995ffa42448e1ccf7a063cdc30dcb6ed7c7ec34ed38af2c0b0f652f83"
+    },
+    {
+      "destination": "models/rk3588/vit_compare.json",
+      "size": 90,
+      "sha256": "7df0415b7f555b6bd334148f1d4133ed58b4f40e1be8397176bc1986f45c097a"
+    },
+    {
+      "destination": "models/rk3588/vit_embedding.rknn",
+      "size": 175384115,
+      "sha256": "1160929d780afc87c1bce8100b6de52ee4b725211e90c52c409d2dd1ead22970"
+    },
+    {
+      "destination": "models/rk3588/vit_head_fp32.onnx",
+      "size": 22627331,
+      "sha256": "7b28ef2d067427846142d76c80988b2b9d6cf465296e38df92e3132afaef37ad"
+    },
+    {
+      "destination": "models/rk3588/yolo_hanzi_dense_raw.rknn",
+      "size": 6700083,
+      "sha256": "33a1ad19802cb902ed9d9d42d98dcab190b78833c08359071ef223cc15a025e9"
+    }
+  ]
+}
